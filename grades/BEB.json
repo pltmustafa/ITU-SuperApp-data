@@ -1,0 +1,344 @@
+[
+  {
+    "brans": "BEB",
+    "dersNo": "105",
+    "terms": [
+      {
+        "dersNo": "105",
+        "donemKodu": "201820",
+        "yilAdi": "2017-2018",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 21,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 15,
+            "Yuzde": 71.43
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 1,
+            "Yuzde": 4.76
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 5,
+            "Yuzde": 23.81
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "201810",
+        "yilAdi": "2017-2018",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 28,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 19,
+            "Yuzde": 67.86
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 8,
+            "Yuzde": 28.57
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "201920",
+        "yilAdi": "2018-2019",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 17,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 6,
+            "Yuzde": 35.29
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 10,
+            "Yuzde": 58.82
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "201910",
+        "yilAdi": "2018-2019",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 14,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 9,
+            "Yuzde": 64.29
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 5,
+            "Yuzde": 35.71
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202020",
+        "yilAdi": "2019-2020",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 64,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 50,
+            "Yuzde": 78.12
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 13,
+            "Yuzde": 20.31
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202010",
+        "yilAdi": "2019-2020",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 55,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 41,
+            "Yuzde": 74.55
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 14,
+            "Yuzde": 25.45
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202220",
+        "yilAdi": "2021-2022",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 31,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 21,
+            "Yuzde": 67.74
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 10,
+            "Yuzde": 32.26
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202210",
+        "yilAdi": "2021-2022",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 45,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 38,
+            "Yuzde": 84.44
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 7,
+            "Yuzde": 15.56
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202320",
+        "yilAdi": "2022-2023",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 44,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 31,
+            "Yuzde": 70.45
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 13,
+            "Yuzde": 29.55
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202310",
+        "yilAdi": "2022-2023",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 84,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 65,
+            "Yuzde": 77.38
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 18,
+            "Yuzde": 21.43
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202410",
+        "yilAdi": "2023-2024",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 77,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 61,
+            "Yuzde": 79.22
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 16,
+            "Yuzde": 20.78
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202520",
+        "yilAdi": "2024-2025",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 67,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 45,
+            "Yuzde": 67.16
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 21,
+            "Yuzde": 31.34
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202620",
+        "yilAdi": "2025-2026",
+        "donemTip": "Bahar Dönemi",
+        "toplamOgrenci": 45,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 38,
+            "Yuzde": 84.44
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 5,
+            "Yuzde": 11.11
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 2,
+            "Yuzde": 4.44
+          }
+        ]
+      },
+      {
+        "dersNo": "105",
+        "donemKodu": "202610",
+        "yilAdi": "2025-2026",
+        "donemTip": "Güz Dönemi",
+        "toplamOgrenci": 37,
+        "dagilim": [
+          {
+            "HarfNotu": "BL",
+            "Sayi": 28,
+            "Yuzde": 75.68
+          },
+          {
+            "HarfNotu": "BZ",
+            "Sayi": 8,
+            "Yuzde": 21.62
+          },
+          {
+            "HarfNotu": "VF",
+            "Sayi": 0,
+            "Yuzde": 0.0
+          }
+        ]
+      }
+    ]
+  }
+]
